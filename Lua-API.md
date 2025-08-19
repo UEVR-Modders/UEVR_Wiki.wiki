@@ -89,4 +89,14 @@ UEVR Callbacks
 
 UObject Hook
 
+## Lua Prefabs and Examples
 
+### Directional Audio
+For fixing audio direction when using Aim Methods outside of "game"
+```lua
+if hmd_component~=nil then
+   PlayerController:SetAudioListenerOverride(hmd_component,FVector,FRotator)
+end
+```
+- needs HMD component or similar object (origin of listener)
+- Vector and Rotator are relative and can be set to (0,0,0)
