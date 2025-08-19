@@ -1,4 +1,4 @@
-## Pros
+# Pros
 
 * Easy to read
 * Simple to learn
