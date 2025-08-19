@@ -98,5 +98,5 @@ if hmd_component~=nil then
    PlayerController:SetAudioListenerOverride(hmd_component,FVector,FRotator)
 end
 ```
-- needs HMD component or similar object (origin of listener)
-- Vector and Rotator are relative and can be set to (0,0,0)
+* needs HMD component or similar object (origin of listener)
+* Vector and Rotator are relative and can be set to (0,0,0)
